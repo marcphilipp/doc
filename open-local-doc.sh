@@ -1,1 +1,0 @@
-firefox build/docs/asciidoc/user-guide/index.html
